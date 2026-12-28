@@ -54,6 +54,7 @@ public class HomePage extends BasePage {
     }
 
     public List<String> getIndexImagesTexts() {
+        System.out.println("Hello");
         List<String> imagesTexts = new ArrayList<>();
         for (WebElement menuItem : getIndexImagesTextElements()) {
             imagesTexts.add(menuItem.getText());
