@@ -18,6 +18,7 @@ public class Board {
     @Data
     @JsonIgnoreProperties(ignoreUnknown = true)
     public static class Prefs {
+        ISO8601Utils iso8601Utils1;
         ISO8601Utils iso8601Utils;
         private String background;
     }
