@@ -29,6 +29,7 @@ public abstract class BasePage {
     }
 
     public List<String> getMenuTexts() {
+        System.out.println("Hello");
         List<String> menuTexts = new ArrayList<>();
         for (WebElement menuItem : getMenuElements()) {
             menuTexts.add(menuItem.getText());
